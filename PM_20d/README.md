@@ -11,7 +11,7 @@
   - `(Taipower) Prev2 ...`（前兩期）、`(Taipower) Prev3 ...`（前三期）
   - 紀錄存在設備 flash 內，斷電不會遺失；新裝置或剛出廠重置時顯示 `—` / 0，要等第二次歸零起才有完整一期可封存。
 - OTA 統一讀取 `firmware-we`。
-- 手動更新請下載  https://github.com/Billtou/public/blob/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.0.bin
+- 手動更新請下載  https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.0.bin
 
 # 3.8 版更新內容 [詳細](https://github.com/Billtou/public/blob/main/PM_20/PM_20_v2/beta/3_8_0_update_readme.md)
 *「台電帳單對齊:雙月級距 + 跨季日數比例切割」
