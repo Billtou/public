@@ -1,16 +1,16 @@
 {
     "name":  "AUTOMATE.PM-02a(Eth+WiFi)",
-    "version":  "3.6",
+    "version":  "3.6.1",
     "home_assistant_domain":  "esphome",
     "new_install_prompt_erase":  false,
     "builds":  [
                    {
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
-                                   "path":  "https://raw.githubusercontent.com/Billtou/public/main/PM_02a/firmware-we/automate-pm-02a.ota_we_3.6.bin",
-                                   "md5":  "dd7fcb817db10bb13052a0f9a96baf4d",
-                                   "sha256":  "72928e74c73ceec604e66c8568c4872d6d793201526a27b0ee02acccfeabcb8f",
-                                   "summary":  "v3.6 Ethernet+WiFi unified build (auto-failover)"
+                                   "path":  "https://raw.githubusercontent.com/Billtou/public/main/PM_02a/firmware-we/automate-pm-02a.ota_we_3.6.1.bin",
+                                   "md5":  "263575dcc33cf8f34a846426a9c38964",
+                                   "sha256":  "d6180d88b265c4ff8326f8e5cc83d654c629a8d2ec4927e9cb376d8aede4f411",
+                                   "summary":  "v3.6.1 Ethernet+WiFi unified build (auto-failover)"
                                }
                    }
                ]
