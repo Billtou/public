@@ -1,3 +1,7 @@
+### 2026/12/07 v4.1 Update
+- BL0910 讀取間隔由 1 秒改為 **20 秒**，消除 log 連續跳 `bl0910.sensor took a long time` 警告（20 路 CT 走 UART 每秒輪詢會偶爾卡到門檻）。功率/度數計量不受影響。
+- 手動更新：https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.1.bin
+
 ### 2026/11/27 v4.0 Update
 - **網線 / WiFi 自動雙切**：單一韌體同時支援網線與 WiFi，不再分 firmware-e / firmware-w。
   - 網線優先：插上網線即自動關閉 WiFi（含熱點）。
