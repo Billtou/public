@@ -1,3 +1,7 @@
+### 2026/12/07 v3.6.1 Update
+- 修正 **Current DateTime 在 HA 顯示「不可用」**：新版 Home Assistant 不允許唯讀 sensor 使用 `entity_category: config`，會拒絕加入該實體。已改為 `diagnostic`。
+- 新增 **Home Assistant 備援時間來源**：NTP（UDP 123）被路由器/防火牆擋住時，HA 一連上即把系統時鐘設好，`Current DateTime`、計費與自動歸零照常運作；NTP 之後通了會自動接手校正。
+
 ### 2026/11/27 v3.6 Update
 - **網線 / WiFi 自動雙切**：單一韌體同時支援網線與 WiFi，不再分 OTA 資料夾。
   - 網線優先：插上網線即自動關閉 WiFi（含熱點）。
