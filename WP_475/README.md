@@ -96,6 +96,7 @@ WeatherPanel 系列是 AUTOMATE 推出的智能氣象面板,搭載 **7.5" 電子
 | 🇹🇼 **官方資料源** | 中央氣象署 OpenData,7 日 + 3 日逐 3 小時逐時細部 |
 | 🖼️ **電子紙顯示** | 反光技術,光線越強越清楚,無背光不傷眼 |
 | 🔗 **智能家庭接入** | Matter 版跨生態(Apple / Google / SmartThings / HA / Alexa);HomeKit 版原生接入 Apple 家庭 |
+| 🏠 **Home Assistant(MQTT)** | 兩版皆可另接 MQTT,在 HA 直接改氣象設定與排程(章節 5C) |
 | ⏰ **自動排程更新** | 7 個固定時刻 + 3 個自訂時刻,亦可手動觸發 |
 | 🌑 **節氣 / 月相 / 日出日落** | 內建天文計算,不需聯網就能算 |
 
@@ -230,6 +231,29 @@ WeatherPanel 系列是 AUTOMATE 推出的智能氣象面板,搭載 **7.5" 電子
 HA → 設定 → 裝置與服務 → 新增整合 → **HomeKit Controller** → 選 `WP475-XXXXXX` → 輸入 `111-88-999`。
 
 > ⚠️ HomeKit 版一次只綁定一個 HomeKit 家庭。要同時被多個平台控制,請改用 **Matter 版**(章節 6)。
+
+### 5C · 進階:Home Assistant(MQTT)
+
+**Matter 版與 HomeKit 版都支援**(韌體 **1.0.10** 起)。WeatherPanel 可透過 **MQTT** 直接接上 Home Assistant,與 Matter / HomeKit 配對**互不干擾、可並存**,不需從原本的生態移除裝置。
+
+**前置**:一台 MQTT Broker(例如 HA 的 Mosquitto broker add-on),與 WeatherPanel 在同一網段;HA 已安裝 **MQTT 整合**。
+
+1. 開 WeatherPanel Web UI(章節 7.1)→ 底部 **工程模式** 分頁 → 找到「**MQTT / Home Assistant**」卡(此卡免登入即可編輯)
+2. 填入 **Broker IP**、**Port**(預設 `1883`)、**Username**、**Password**
+3. 按「**連線測試**」確認可連 → 再按「**儲存並啟用**」
+4. HA 會自動探索到裝置「**WP-475-XXXXXX**」,共 20 個實體:
+
+| HA 實體 | 類型 | 對應 Web UI |
+|---|---|---|
+| 手動更新 | 按鈕 | 立刻重抓氣象並重畫 e-paper |
+| CWA API Key | 文字 | CWA 氣象署抓取設定 |
+| 縣市 / 鄉鎮區 | 下拉選單 | CWA 氣象署抓取設定(換縣市後鄉鎮區選項自動更新) |
+| 預報模式 / 顯示方向 | 下拉選單 | 預報內容與顯示調整 |
+| 自動更新 自動化開關 | 開關 | 自動更新排程 · 總開關 |
+| 固定時刻 × 7 | 開關 | `00:15` ~ `21:15` 各一顆 |
+| 自訂時刻 × 3(啟用 + 時間) | 開關 + 文字 | 時間格式 `HH:MM`(24 小時制) |
+
+> HA 與 Web UI **雙向同步**:在 HA 改的設定會存進裝置;改 API Key / 縣市 / 鄉鎮區 / 預報模式 / 顯示方向時,裝置會自動重抓氣象並重畫 e-paper。在 Web UI 存檔,HA 上的值也會跟著更新。要停用或清除 MQTT 設定,同卡的「停用 / 刪除設定」即可。
 
 ---
 
