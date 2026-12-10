@@ -1,3 +1,8 @@
+### 2026/12/10 v3.6.3 Update
+- 修正 **電價單價與級距設定在斷電 / 重開機 / OTA 後會變回出廠預設值** 的問題：`(Taipower) Energy Threshold 1~5` 及各級距夏月／非夏月單價，現在會記住使用者在 HA 修改後的數值。
+  - 注意：舊版從未儲存這些數值，更新後第一次開機會是出廠預設值；若您曾自行調整單價或級距，請更新後再設定一次。
+- 手動更新：https://raw.githubusercontent.com/Billtou/public/main/PM_02a/firmware-we/automate-pm-02a.ota_we_3.6.3.bin
+
 ### 2026/12/10 v3.6.2 Update
 - 修正 **HA 日誌出現「state class ... is impossible」警告**：新版 Home Assistant 會檢查 `device_class` 與 `state_class` 的組合，不符合的感測器無法產生長期統計。已修正：
   - `Ch1 Energy` / `Ch2 Energy`：`measurement` → `total_increasing`（累計電能，可正常產生長期統計並選入能源面板）。
