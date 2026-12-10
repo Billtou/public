@@ -8,8 +8,8 @@
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
                                    "path":  "https://raw.githubusercontent.com/Billtou/public/main/PM_02a/firmware-we/automate-pm-02a.ota_we_3.6.2.bin",
-                                   "md5":  "9bee7dbe3961bfcf259bdf4513d20bbc",
-                                   "sha256":  "516043297dea34ba4832dd16a627783b31040ee6cee83ff9848cad5150868a2c",
+                                   "md5":  "8676048a936d140a382b344df1200abc",
+                                   "sha256":  "adaef33703a1b1d8827fbba4aebe133edecda31cdcdb81de246e0259974d2782",
                                    "summary":  "v3.6.2 Ethernet+WiFi unified build (auto-failover)"
                                }
                    }
