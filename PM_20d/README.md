@@ -1,3 +1,9 @@
+### 2026/12/10 v4.2 Update
+- 修正 **HA 日誌出現「state class 'total_increasing' ... monetary」警告**：`(Taipower) Count Power Cost` 的 `state_class` 由 `total_increasing` 改為 `total`（新版 Home Assistant 規定金額類只能用 `total`）。能源面板「追蹤總成本的實體」仍可選取。
+- 更新後 HA 可能在 **開發者工具 > 統計** 提示「修復統計資料」，依提示處理一次舊資料即可。
+- 內部：Flash 模式設定改用 ESP-IDF 原生寫法（DIO），移除編譯時的無效設定警告；功能無變化。
+- 手動更新：https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.2.bin
+
 ### 2026/12/07 v4.1 Update
 - BL0910 讀取間隔由 1 秒改為 **20 秒**，消除 log 連續跳 `bl0910.sensor took a long time` 警告（20 路 CT 走 UART 每秒輪詢會偶爾卡到門檻）。功率/度數計量不受影響。
 - 手動更新：https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.1.bin
