@@ -1,3 +1,11 @@
+### 2026/12/10 v3.6.2 Update
+- 修正 **HA 日誌出現「state class ... is impossible」警告**：新版 Home Assistant 會檢查 `device_class` 與 `state_class` 的組合，不符合的感測器無法產生長期統計。已修正：
+  - `Ch1 Energy` / `Ch2 Energy`：`measurement` → `total_increasing`（累計電能，可正常產生長期統計並選入能源面板）。
+  - `2 Way Power` / `2 Way Current`：`total_increasing` → `measurement`（即時功率／電流）。
+  - `(Taipower) Count Power Cost`：`total_increasing` → `total`（金額類只能用 `total`，能源面板「追蹤總成本的實體」仍可選取）。
+- 更新後 HA 可能在 **開發者工具 > 統計** 提示「修復統計資料」，依提示處理一次舊資料即可。
+- 內部：Flash 模式設定改用 ESP-IDF 原生寫法（DIO），移除編譯時的無效設定警告；功能無變化。
+
 ### 2026/12/07 v3.6.1 Update
 - 修正 **Current DateTime 在 HA 顯示「不可用」**：新版 Home Assistant 不允許唯讀 sensor 使用 `entity_category: config`，會拒絕加入該實體。已改為 `diagnostic`。
 - 新增 **Home Assistant 備援時間來源**：NTP（UDP 123）被路由器/防火牆擋住時，HA 一連上即把系統時鐘設好，`Current DateTime`、計費與自動歸零照常運作；NTP 之後通了會自動接手校正。
