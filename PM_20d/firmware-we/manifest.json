@@ -1,16 +1,16 @@
 {
     "name":  "AUTOMATE.PM-20d(Eth+WiFi)",
-    "version":  "4.1",
+    "version":  "4.2",
     "home_assistant_domain":  "esphome",
     "new_install_prompt_erase":  false,
     "builds":  [
                    {
                        "chipFamily":  "ESP32-S3",
                        "ota":  {
-                                   "path":  "https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.1.bin",
-                                   "md5":  "1c4fd91f884284ea06a5677ec143376e",
-                                   "sha256":  "86be9efad7cac785db83eeaff20c0e19aa8f42e53a7ca500e1962061b4f7549b",
-                                   "summary":  "v4.1 Ethernet+WiFi unified build (auto-failover)"
+                                   "path":  "https://raw.githubusercontent.com/Billtou/public/main/PM_20d/firmware-we/automate-pm-20d.ota_we_4.2.bin",
+                                   "md5":  "c40b9a81b617ccad501b09a952af5c47",
+                                   "sha256":  "ba3f3b017e4c36aeeb00479605413ebcf96a6f2041127a970ae0872cabe8443a",
+                                   "summary":  "v4.2 Ethernet+WiFi unified build (auto-failover)"
                                }
                    }
                ]
