@@ -4,6 +4,8 @@
   - `2 Way Power` / `2 Way Current`：`total_increasing` → `measurement`（即時功率／電流）。
   - `(Taipower) Count Power Cost`：`total_increasing` → `total`（金額類只能用 `total`，能源面板「追蹤總成本的實體」仍可選取）。
 - 更新後 HA 可能在 **開發者工具 > 統計** 提示「修復統計資料」，依提示處理一次舊資料即可。
+- 修正 **`Auto Reset Mode`（自動歸零）斷電或 OTA 後會自動變回 OFF** 的問題：改為預設 **ON**，並記住使用者設定（關閉後斷電/OTA 仍保持關閉）。
+  - 注意：舊版從未儲存此開關狀態，更新後第一次開機會是 ON；不需要自動歸零的使用者請再手動關閉一次。
 - 內部：Flash 模式設定改用 ESP-IDF 原生寫法（DIO），移除編譯時的無效設定警告；功能無變化。
 
 ### 2026/12/07 v3.6.1 Update
