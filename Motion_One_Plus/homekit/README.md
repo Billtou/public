@@ -3,6 +3,14 @@
 > **毫米波雷達 × Apple HomeKit × OTA 自動更新**
 > 版本：`1.1.18` ｜ 韌體由 ESP32-C3 驅動
 
+<p align="center">
+<a href="https://youtu.be/pckgbVnbB-0" title="漫畫安裝教學影片（HomeKit 版）(點擊在 YouTube 開啟)">
+  <img src="https://img.youtube.com/vi/pckgbVnbB-0/mqdefault.jpg" width="320" alt="漫畫安裝教學影片（HomeKit 版）">
+</a>
+<br>
+▶️ <a href="https://youtu.be/pckgbVnbB-0"><b>漫畫安裝教學影片（HomeKit 版）</b></a>
+</p>
+
 ---
 
 ## 目錄

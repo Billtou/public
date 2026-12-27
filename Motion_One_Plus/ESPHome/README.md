@@ -1,3 +1,11 @@
+<p align="center">
+<a href="https://youtu.be/D2HANSsH-94" title="漫畫安裝教學影片（ESPHome 版）(點擊在 YouTube 開啟)">
+  <img src="https://img.youtube.com/vi/D2HANSsH-94/mqdefault.jpg" width="320" alt="漫畫安裝教學影片（ESPHome 版）">
+</a>
+<br>
+▶️ <a href="https://youtu.be/D2HANSsH-94"><b>漫畫安裝教學影片（ESPHome 版）</b></a>
+</p>
+
 ## 裝潢期定位時
 - 若還沒有建立wifi或智能環境但需要模擬人感詹測範圍找出安裝的甜蜜點以利木工定位可參考下列說明。
 - 把產品固定於預計擺放的位置與角度，小針戳一下面板小孔會開始讀秒10秒鐘，此時請遠離雷達範圍，聽到短促音開始背景偵測靜待約莫1分鐘左右當第二次短促音響起就設置成功。

@@ -52,6 +52,9 @@
 
 <!-- 影片區:YouTube thumbnail 點擊播放(GitHub 不允許 iframe,thumbnail 是極限) -->
 <p align="center" style="margin:32px 0 40px">
+<a href="https://youtu.be/DZdEAC5TVL8" title="漫畫安裝教學（Matter 版）(點擊在 YouTube 開啟)">
+  <img src="https://img.youtube.com/vi/DZdEAC5TVL8/mqdefault.jpg" width="240" alt="漫畫安裝教學（Matter 版）" style="border-radius:12px;margin:6px">
+</a>
 <a href="https://youtu.be/fF8eUW6vTzo" title="重置進入連網模式(點擊在 YouTube 開啟)">
   <img src="https://img.youtube.com/vi/fF8eUW6vTzo/mqdefault.jpg" width="240" alt="重置進入連網模式" style="border-radius:12px;margin:6px">
 </a>
@@ -66,7 +69,7 @@
 </a>
 </p>
 <p align="center" style="margin:-24px 0 32px;font-size:12px;color:#5a6a7a">
-  ⬆️ 重置進入連網模式 · HA → Apple Home · Apple Home → HA · 毫米波參數調整 ⬆️
+  ⬆️ 漫畫安裝教學 · 重置進入連網模式 · HA → Apple Home · Apple Home → HA · 毫米波參數調整 ⬆️
 </p>
 
 <blockquote style="border-left:4px solid #007AFF;background:#eff7ff;padding:14px 18px;margin:16px auto;border-radius:0 12px 12px 0;color:#1c3d5a;max-width:880px">
